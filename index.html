@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Marianne - 15 anos</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Great+Vibes&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="convite">
+    <h1>marianne</h1>
+    <div class="anos">15 anos</div>
+
+    <div class="texto">
+        Neste dia especial, sua presença é mais que importante!
+    </div>
+
+    <div class="data">
+        <div>
+            <strong>SEXTA</strong><br>
+            19h30
+        </div>
+        <div class="dia">20</div>
+        <div>
+            <strong>MARÇO</strong><br>
+            2025
+        </div>
+    </div>
+
+    <div class="local">Macanudo</div>
+
+    <div class="botoes">
+        <div class="botao" onclick="abrirPresente()">
+            🎁
+            <span>SUGESTÃO DE PRESENTE</span>
+        </div>
+
+        <div class="botao" onclick="confirmarPresenca()">
+            ❤️
+            <span>CONFIRMAR PRESENÇA</span>
+        </div>
+
+        <div class="botao" onclick="abrirMapa()">
+            📍
+            <span>ENDEREÇO NO MAPA</span>
+        </div>
+    </div>
+
+    <div class="rodape">
+        Clique nos ícones para interagir.
+    </div>
+</div>
+
+<!-- MODAL SUGESTÃO DE PRESENTE -->
+<div class="modal" id="modalPresente">
+    <div class="modal-content">
+        <h3>Sugestão de Presente</h3>
+        <p>
+            Perfume e hidratante doces,<br>
+            Roupa: blusa tamanho P e short 38,<br>
+            Maquiagem,<br>
+            Sapatos ou sandálias tamanho 36/37.
+        </p>
+        <button class="fechar" onclick="fecharModal()">Fechar</button>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script src="script.js"></script>
+</body>
+</html>
